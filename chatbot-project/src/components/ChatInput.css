@@ -1,0 +1,33 @@
+.send-button {
+  background-color: rgb(79, 70, 229);
+  color: white;
+  padding: 12px 20px;
+  margin-left: 10px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+}
+.send-button:hover {
+  background-color: rgb(67, 56, 202);
+
+}
+.chat-input{
+  padding: 10px 14px;
+  font-size: 15px;
+
+  background: rgb(255, 255, 255);
+  color: rgb(17, 24, 39);
+
+  border: 1px solid rgb(229, 231, 235);
+  border-radius: 10px;
+
+  outline: none;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+  flex-grow: 1;
+
+}
+.chat-input-container{
+  display: flex;
+  margin-bottom: 40px;
+}
