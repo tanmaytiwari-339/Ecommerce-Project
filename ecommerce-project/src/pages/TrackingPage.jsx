@@ -1,5 +1,5 @@
 import './TrackingPage.css'
-import './header.css'
+import '../components/Header';
 export function TrackingPage(){
   return (
     <>
