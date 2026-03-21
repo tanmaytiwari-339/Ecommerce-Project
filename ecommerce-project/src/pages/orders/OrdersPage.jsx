@@ -5,7 +5,7 @@ import './OrdersPage.css';
 import { OrderHeader } from './OrderHeader.jsx';
 import { OrderDetailGrid } from './OrderDetailGrid.jsx';
 
-export function Orderspage({ cart }) {
+export function Orderspage({ cart , loadCart }) {
   const [orders, setOrders] = useState([]);
   useEffect(() => {
     const fetchOrdersdata = async ()=>{
@@ -28,7 +28,7 @@ export function Orderspage({ cart }) {
               <div key={order.id} className="order-container">
 
                 <OrderHeader order={order} />
-                <OrderDetailGrid order={order}/>
+                <OrderDetailGrid order={order} loadCart={loadCart}/>
               </div>
             );
           })}
