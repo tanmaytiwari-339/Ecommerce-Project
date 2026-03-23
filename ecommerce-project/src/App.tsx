@@ -4,7 +4,7 @@ import {useState,useEffect} from 'react';
 import { HomePage } from './pages/home/HomePage'
 import { CheckoutPage } from './pages/checkout/CheckoutPage';
 import { Orderspage } from './pages/orders/OrdersPage';
-import { TrackingPage } from './pages/TrackingPage';
+import { TrackingPage } from './pages/tracking/TrackingPage';
 import './App.css'
 
 function App() {
