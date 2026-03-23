@@ -15,10 +15,11 @@ export function Product({ product, loadCart }) {
     setQuantity(qunatitySelected);
   }
   return (
-    <div key={product.id} className="product-container">
+    <div key={product.id} className="product-container"
+      data-testid="product-container">
       <div className="product-image-container">
         <img className="product-image"
-        data-testid="product-image"
+          data-testid="product-image"
           src={product.image} />
       </div>
 
